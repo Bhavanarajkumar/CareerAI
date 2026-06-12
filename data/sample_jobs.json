@@ -1,0 +1,90 @@
+[
+  {
+    "external_id": "sample-001",
+    "title": "Machine Learning Engineer",
+    "company": "TechVision AI",
+    "location": "Remote, USA",
+    "salary": "$120,000 - $160,000",
+    "apply_link": "https://example.com/jobs/ml-engineer",
+    "description": "We are seeking a Machine Learning Engineer to design and deploy ML models at scale. Requirements: Python, TensorFlow/PyTorch, scikit-learn, SQL, AWS, Docker, Kubernetes. Experience with NLP and LLMs preferred. You will work on recommendation systems, model monitoring, and MLOps pipelines. Bachelor's in CS or related field. 3+ years experience in ML engineering.",
+    "skills": ["python", "tensorflow", "pytorch", "scikit-learn", "sql", "aws", "docker", "kubernetes", "machine learning", "nlp", "llm"],
+    "source": "sample"
+  },
+  {
+    "external_id": "sample-002",
+    "title": "Full Stack Developer",
+    "company": "CloudNova Inc",
+    "location": "Bangalore, India",
+    "salary": "₹12 LPA - ₹18 LPA",
+    "apply_link": "https://example.com/jobs/fullstack",
+    "description": "Join our product team as a Full Stack Developer. Build scalable web applications using React, Node.js, and PostgreSQL. Requirements: JavaScript, TypeScript, React, Node.js, REST API, Git, Agile. Experience with AWS and Docker is a plus. 2-4 years of professional development experience required.",
+    "skills": ["javascript", "typescript", "react", "node.js", "postgresql", "rest api", "git", "agile", "aws", "docker"],
+    "source": "sample"
+  },
+  {
+    "external_id": "sample-003",
+    "title": "Data Scientist",
+    "company": "Analytics Pro",
+    "location": "Hyderabad, India",
+    "salary": "₹10 LPA - ₹15 LPA",
+    "apply_link": "https://example.com/jobs/data-scientist",
+    "description": "Data Scientist role focusing on predictive analytics and business intelligence. Skills: Python, pandas, numpy, scikit-learn, SQL, Power BI, statistical modeling, A/B testing. You will collaborate with stakeholders to deliver data-driven insights. Master's degree preferred. Strong communication skills required.",
+    "skills": ["python", "pandas", "numpy", "scikit-learn", "sql", "power bi", "data analysis", "machine learning"],
+    "source": "sample"
+  },
+  {
+    "external_id": "sample-004",
+    "title": "Python Developer",
+    "company": "FinServe Global",
+    "location": "Mumbai, India",
+    "salary": "₹8 LPA - ₹14 LPA",
+    "apply_link": "https://example.com/jobs/python-dev",
+    "description": "Python Developer for fintech backend services. Build APIs with FastAPI/Django, integrate payment gateways, work with PostgreSQL and Redis. Requirements: Python, Django/FastAPI, REST API, SQL, Git, Linux. Knowledge of financial domain is beneficial. 1-3 years experience.",
+    "skills": ["python", "django", "fastapi", "rest api", "postgresql", "redis", "git", "linux"],
+    "source": "sample"
+  },
+  {
+    "external_id": "sample-005",
+    "title": "AI/ML Intern",
+    "company": "StartupAI Labs",
+    "location": "Remote",
+    "salary": "₹25,000/month stipend",
+    "apply_link": "https://example.com/jobs/ai-intern",
+    "description": "Internship for AI & Data Science students. Work on LangChain agents, RAG pipelines, and Streamlit dashboards. Skills: Python, machine learning basics, NLP, Git. Familiarity with OpenAI/Gemini APIs is a plus. Currently pursuing B.Tech in AI/CS/Data Science.",
+    "skills": ["python", "machine learning", "nlp", "langchain", "streamlit", "git", "openai"],
+    "source": "sample"
+  },
+  {
+    "external_id": "sample-006",
+    "title": "DevOps Engineer",
+    "company": "InfraCloud Systems",
+    "location": "Pune, India",
+    "salary": "₹14 LPA - ₹22 LPA",
+    "apply_link": "https://example.com/jobs/devops",
+    "description": "DevOps Engineer to manage CI/CD pipelines and cloud infrastructure. Requirements: AWS/Azure, Docker, Kubernetes, Terraform, Jenkins, Linux, Python/Bash scripting. Implement monitoring with Prometheus/Grafana. 3+ years DevOps experience.",
+    "skills": ["aws", "docker", "kubernetes", "terraform", "jenkins", "linux", "python", "ci/cd", "devops"],
+    "source": "sample"
+  },
+  {
+    "external_id": "sample-007",
+    "title": "Frontend Developer (React)",
+    "company": "DesignHub Digital",
+    "location": "Chennai, India",
+    "salary": "₹6 LPA - ₹10 LPA",
+    "apply_link": "https://example.com/jobs/frontend",
+    "description": "Frontend Developer to create responsive UIs with React and TypeScript. Skills: HTML, CSS, JavaScript, React, Redux, REST API integration, Git. Experience with Figma and UI/UX principles. 1-2 years experience. Freshers with strong portfolio welcome.",
+    "skills": ["html", "css", "javascript", "react", "typescript", "rest api", "git", "figma"],
+    "source": "sample"
+  },
+  {
+    "external_id": "sample-008",
+    "title": "Cloud Solutions Architect",
+    "company": "Amazon Web Services Partner",
+    "location": "Remote, Global",
+    "salary": "$140,000 - $190,000",
+    "apply_link": "https://example.com/jobs/cloud-architect",
+    "description": "Cloud Solutions Architect designing enterprise cloud migrations. Deep expertise in AWS, microservices, serverless, and security best practices. AWS certifications required (Solutions Architect Professional preferred). 7+ years in cloud engineering.",
+    "skills": ["aws", "microservices", "docker", "kubernetes", "terraform", "python", "cloud computing", "devops"],
+    "source": "sample"
+  }
+]

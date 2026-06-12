@@ -1,0 +1,21 @@
+{
+  "skills": [
+    "python", "java", "javascript", "typescript", "react", "angular", "vue",
+    "node.js", "django", "flask", "fastapi", "spring boot", "sql", "mysql",
+    "postgresql", "mongodb", "redis", "aws", "azure", "gcp", "docker",
+    "kubernetes", "git", "ci/cd", "jenkins", "machine learning", "deep learning",
+    "tensorflow", "pytorch", "scikit-learn", "pandas", "numpy", "matplotlib",
+    "seaborn", "nlp", "natural language processing", "computer vision",
+    "data analysis", "data science", "data engineering", "power bi", "tableau",
+    "excel", "html", "css", "bootstrap", "tailwind", "rest api", "graphql",
+    "microservices", "agile", "scrum", "jira", "linux", "bash", "shell scripting",
+    "c++", "c#", ".net", "php", "ruby", "go", "golang", "rust", "swift", "kotlin",
+    "android", "ios", "flutter", "react native", "streamlit", "langchain",
+    "openai", "gemini", "llm", "generative ai", "rag", "vector database",
+    "pinecone", "chromadb", "etl", "apache spark", "hadoop", "kafka",
+    "communication", "leadership", "problem solving", "teamwork", "critical thinking",
+    "project management", "devops", "terraform", "ansible", "selenium",
+    "unit testing", "pytest", "jest", "api development", "cloud computing",
+    "cybersecurity", "blockchain", "solidity", "web3", "figma", "ui/ux"
+  ]
+}

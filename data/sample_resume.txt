@@ -1,0 +1,40 @@
+JOHN DOE
+Email: john.doe@email.com | Phone: +91 98765 43210 | LinkedIn: linkedin.com/in/johndoe
+
+SUMMARY
+Motivated B.Tech AI & Data Science graduate with hands-on experience in Python, Machine Learning,
+and full-stack development. Passionate about building intelligent applications using LangChain and LLMs.
+
+SKILLS
+Python, Java, SQL, Machine Learning, Deep Learning, TensorFlow, PyTorch, scikit-learn,
+Pandas, NumPy, NLP, Computer Vision, React, JavaScript, Node.js, Git, Docker, AWS,
+Streamlit, LangChain, OpenAI, Data Analysis, Communication, Teamwork, Problem Solving
+
+EXPERIENCE
+Machine Learning Intern | TechVision AI | Remote | Jun 2024 - Aug 2024
+- Built a recommendation system using Python and scikit-learn achieving 92% accuracy
+- Deployed ML models using Docker and AWS EC2
+- Collaborated with a team of 4 engineers using Agile methodology
+
+Python Developer Intern | StartupAI Labs | Bangalore | Jan 2024 - May 2024
+- Developed REST APIs using FastAPI and PostgreSQL
+- Created Streamlit dashboards for data visualization
+- Integrated OpenAI GPT API for chatbot functionality
+
+PROJECTS
+CareerAI Job Search Assistant
+- Built an AI-powered job search platform using Streamlit, LangChain, and Gemini API
+- Implemented ATS resume scoring and job matching algorithms
+- Technologies: Python, Streamlit, SQLite, LangChain
+
+Sentiment Analysis System
+- Developed NLP model for product review classification using TensorFlow
+- Achieved 88% F1-score on test dataset
+
+EDUCATION
+B.Tech in Artificial Intelligence & Data Science
+ABC University, India | 2021 - 2025 | CGPA: 8.5/10
+
+CERTIFICATIONS
+- Google Data Analytics Professional Certificate
+- AWS Cloud Practitioner
